@@ -46,6 +46,7 @@ const duenke324 = {
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/duenke324/dflix2">DFlix</a></h3>
       <p>Media server privado para uso familiar: um "Netflix caseiro" para os teus próprios filmes e séries. O administrador faz upload dos vídeos, gere categorias e utilizadores, e cada pessoa tem a sua watchlist e o <b>Continuar a Ver</b>. Legendas automáticas via OpenSubtitles.</p>
+      <p>🌐 <a href="https://dflix.me"><b>dflix.me</b></a></p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
         <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
@@ -154,6 +155,8 @@ const duenke324 = {
 ## 📫 Onde me encontrar
 
 <p align="center">
+  <a href="https://remind.uno"><img src="https://img.shields.io/badge/remind.uno-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="remind.uno"/></a>
+  <a href="https://dflix.me"><img src="https://img.shields.io/badge/dflix.me-E50914?style=for-the-badge&logo=googlechrome&logoColor=white" alt="dflix.me"/></a>
   <a href="https://github.com/duenke324"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <!-- Acrescenta aqui os teus contactos, por exemplo:
   <a href="https://www.linkedin.com/in/O-TEU-PERFIL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
