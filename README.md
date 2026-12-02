@@ -155,10 +155,6 @@ const duenke324 = {
 ## 📫 Onde me encontrar
 
 <p align="center">
-  🌐 Os meus sites: <a href="https://remind.uno"><b>remind.uno</b></a> · <a href="https://dflix.me"><b>dflix.me</b></a>
-</p>
-
-<p align="center">
   <a href="https://remind.uno"><img src="https://img.shields.io/badge/remind.uno-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="remind.uno"/></a>
   <a href="https://dflix.me"><img src="https://img.shields.io/badge/dflix.me-E50914?style=for-the-badge&logo=googlechrome&logoColor=white" alt="dflix.me"/></a>
   <a href="https://github.com/duenke324"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
