@@ -6,7 +6,7 @@
 
 ## Sobre mim
 
-**CEO da HFA** e programador em Portugal, focado em **backend** e em **Inteligência Artificial aplicada**. Construo aplicações completas, da base de dados e da API à interface web, e uso IA para as tornar mais úteis e para automatizar trabalho repetitivo.
+**CEO da [HFA](https://hfacorp.me)** e programador em Portugal, focado em **backend** e em **Inteligência Artificial aplicada**. Construo aplicações completas, da base de dados e da API à interface web, e uso IA para as tornar mais úteis e para automatizar trabalho repetitivo.
 
 - Desenvolvo **APIs e servidores** em Node.js e Express, com MySQL e MongoDB
 - Integro **modelos de linguagem (LLMs)** em aplicações e uso IA no meu dia a dia de programação
@@ -15,7 +15,7 @@
 
 ## About me
 
-**CEO of HFA** and developer based in Portugal, focused on **backend** and **applied Artificial Intelligence**. I build complete applications, from the database and API to the web interface, and use AI to make them more useful and to automate repetitive work.
+**CEO of [HFA](https://hfacorp.me)** and developer based in Portugal, focused on **backend** and **applied Artificial Intelligence**. I build complete applications, from the database and API to the web interface, and use AI to make them more useful and to automate repetitive work.
 
 - Building **APIs and servers** with Node.js and Express, on MySQL and MongoDB
 - Integrating **language models (LLMs)** into applications and using AI in my day-to-day development
@@ -78,6 +78,7 @@
 
 <div align="center">
 
+[![hfacorp.me](https://img.shields.io/badge/hfacorp.me-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hfacorp.me)
 [![remind.uno](https://img.shields.io/badge/remind.uno-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://remind.uno)
 [![dflix.me](https://img.shields.io/badge/dflix.me-E50914?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dflix.me)
 [![GitHub](https://img.shields.io/badge/GitHub-duenke324-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duenke324)
