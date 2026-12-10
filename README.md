@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:1F2937&height=140&section=header&text=duenke324&fontSize=38&fontColor=ffffff&fontAlignY=45&desc=Programador%20Backend%20%C2%B7%20Intelig%C3%AAncia%20Artificial&descAlignY=68&descSize=16" alt="duenke324 · Programador Backend · Inteligência Artificial" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:1F2937&height=140&section=header&text=duenke324&fontSize=38&fontColor=ffffff&fontAlignY=45&desc=CEO%20da%20HFA%20%C2%B7%20Programador%20Backend%20%C2%B7%20Intelig%C3%AAncia%20Artificial&descAlignY=68&descSize=16" alt="duenke324 · CEO da HFA · Programador Backend · Inteligência Artificial" width="100%"/>
 
 </div>
 
 ## Sobre mim
 
-Programador em Portugal, focado em **backend** e em **Inteligência Artificial aplicada**. Construo aplicações completas, da base de dados e da API à interface web, e uso IA para as tornar mais úteis e para automatizar trabalho repetitivo.
+**CEO da [HFA](https://hfacorp.me)** e programador em Portugal, focado em **backend** e em **Inteligência Artificial aplicada**. Construo aplicações completas, da base de dados e da API à interface web, e uso IA para as tornar mais úteis e para automatizar trabalho repetitivo.
 
 - Desenvolvo **APIs e servidores** em Node.js e Express, com MySQL e MongoDB
 - Integro **modelos de linguagem (LLMs)** em aplicações e uso IA no meu dia a dia de programação
@@ -15,7 +15,7 @@ Programador em Portugal, focado em **backend** e em **Inteligência Artificial a
 
 ## About me
 
-Developer based in Portugal, focused on **backend** and **applied Artificial Intelligence**. I build complete applications, from the database and API to the web interface, and use AI to make them more useful and to automate repetitive work.
+**CEO of [HFA](https://hfacorp.me)** and developer based in Portugal, focused on **backend** and **applied Artificial Intelligence**. I build complete applications, from the database and API to the web interface, and use AI to make them more useful and to automate repetitive work.
 
 - Building **APIs and servers** with Node.js and Express, on MySQL and MongoDB
 - Integrating **language models (LLMs)** into applications and using AI in my day-to-day development
@@ -78,6 +78,7 @@ Developer based in Portugal, focused on **backend** and **applied Artificial Int
 
 <div align="center">
 
+[![hfacorp.me](https://img.shields.io/badge/hfacorp.me-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hfacorp.me)
 [![remind.uno](https://img.shields.io/badge/remind.uno-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://remind.uno)
 [![dflix.me](https://img.shields.io/badge/dflix.me-E50914?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dflix.me)
 [![GitHub](https://img.shields.io/badge/GitHub-duenke324-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duenke324)
